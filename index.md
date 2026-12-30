@@ -17,5 +17,5 @@ Hi there 👋
 
 ## Resources
 
-* [My blog](https://magnolo.byethost4.com/) (obsolete)
+* [My blog](https://magnolo.byethost4.com/) (older projects)
 * [GitHub Pages content tests](tests.md)
